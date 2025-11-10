@@ -1,0 +1,44 @@
+{
+  "incidents": [
+    {
+      "id": "INC001",
+      "title": "Application server high CPU usage",
+      "description": "Production app server showing 95% CPU utilization for past 2 hours. Users reporting slow response times. Server: prod-app-01, Application: CustomerPortal",
+      "priority": "High",
+      "category": "Performance",
+      "timestamp": "2025-11-03T14:30:00Z"
+    },
+    {
+      "id": "INC002",
+      "title": "Database connection pool exhausted",
+      "description": "Multiple connection timeout errors in application logs. Error: 'HikariPool-1 - Connection is not available'. Database: prod-db-mysql-01, Max connections: 100",
+      "priority": "Critical",
+      "category": "Database",
+      "timestamp": "2025-11-03T15:45:00Z"
+    },
+    {
+      "id": "INC003",
+      "title": "S3 bucket access denied",
+      "description": "Backup job failing with AccessDenied error. Bucket: prod-backups-us-east-1. IAM role appears to be missing permissions for PutObject action",
+      "priority": "Medium",
+      "category": "Cloud Storage",
+      "timestamp": "2025-11-03T10:15:00Z"
+    },
+    {
+      "id": "INC004",
+      "title": "Kubernetes pod crash loop",
+      "description": "Payment service pods in CrashLoopBackOff state. Namespace: production, Pod: payment-service-xyz. Exit code 137 (OOMKilled)",
+      "priority": "Critical",
+      "category": "Container",
+      "timestamp": "2025-11-03T16:00:00Z"
+    },
+    {
+      "id": "INC005",
+      "title": "SSL certificate expiring soon",
+      "description": "Certificate for api.example.com expires in 7 days. Certificate issued by Let's Encrypt. Auto-renewal process may have failed",
+      "priority": "High",
+      "category": "Security",
+      "timestamp": "2025-11-03T09:00:00Z"
+    }
+  ]
+}

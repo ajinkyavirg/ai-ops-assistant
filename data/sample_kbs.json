@@ -1,0 +1,39 @@
+{
+  "kb_articles": [
+    {
+      "id": "KB001",
+      "title": "High CPU Usage Troubleshooting Guide",
+      "category": "Performance",
+      "content": "Steps to resolve high CPU: 1) Check top processes using 'top' or Task Manager. 2) Review application logs for errors. 3) Check for memory leaks causing excessive GC. 4) Verify database query performance. 5) Check for infinite loops or runaway threads. 6) Consider horizontal scaling if legitimate load increase.",
+      "tags": ["cpu", "performance", "troubleshooting"]
+    },
+    {
+      "id": "KB002",
+      "title": "Database Connection Pool Exhaustion",
+      "category": "Database",
+      "content": "Resolution steps: 1) Check current active connections: 'SHOW PROCESSLIST'. 2) Identify long-running queries and kill if necessary. 3) Review connection pool settings (max size, timeout). 4) Check for connection leaks in application code. 5) Increase pool size if legitimate demand. 6) Implement connection pooling best practices.",
+      "tags": ["database", "connections", "pool", "mysql"]
+    },
+    {
+      "id": "KB003",
+      "title": "AWS S3 Access Denied Issues",
+      "category": "Cloud Storage",
+      "content": "Common causes and fixes: 1) Verify IAM role/user has correct permissions (s3:GetObject, s3:PutObject). 2) Check bucket policy for explicit denies. 3) Verify bucket encryption settings match IAM permissions. 4) Check if bucket is in different region. 5) Review ACLs on bucket and objects. 6) Verify resource-based policies.",
+      "tags": ["s3", "aws", "permissions", "iam"]
+    },
+    {
+      "id": "KB004",
+      "title": "Kubernetes OOMKilled Pod Resolution",
+      "category": "Container",
+      "content": "When pods show OOMKilled (exit code 137): 1) Check pod resource limits in deployment yaml. 2) Review actual memory usage patterns. 3) Increase memory limits if legitimate requirement. 4) Check for memory leaks in application. 5) Review JVM heap settings if Java app. 6) Consider implementing horizontal pod autoscaling.",
+      "tags": ["kubernetes", "oom", "memory", "container", "pod"]
+    },
+    {
+      "id": "KB005",
+      "title": "SSL Certificate Renewal Procedures",
+      "category": "Security",
+      "content": "Certificate renewal process: 1) For Let's Encrypt, check certbot auto-renewal cron job. 2) Manually renew: 'certbot renew'. 3) Verify DNS records for domain validation. 4) Check web server configuration for certificate paths. 5) Test renewal with dry-run first. 6) Restart web services after renewal. 7) Update certificate in load balancers/CDN if applicable.",
+      "tags": ["ssl", "certificate", "security", "letsencrypt"]
+    }
+  ]
+}
